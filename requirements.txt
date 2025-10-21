@@ -1,0 +1,6 @@
+optuna>=3.0.0
+optuna-integration>=3.0.0
+sqlalchemy>=2.0.0
+pandas>=1.5.0
+matplotlib>=3.5.0
+scipy>=1.9.0

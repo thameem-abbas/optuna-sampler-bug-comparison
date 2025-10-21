@@ -1,0 +1,7 @@
+sampler_name,total_trials,unique_configs,duplicate_count,max_repeats,complete_trials,failed_trials,error_trials,duration,success
+Random,50,50,0,1,31,19,0,5.659081935882568,True
+TPE,50,50,0,1,30,20,0,5.880125045776367,True
+CMA-ES,50,14,0,1,10,40,0,3.488536834716797,True
+QMC,50,50,0,1,31,19,0,6.619826793670654,True
+GP,50,49,1,2,27,23,0,11.81137752532959,True
+BoTorch,50,50,0,1,31,19,0,42.453437089920044,True
